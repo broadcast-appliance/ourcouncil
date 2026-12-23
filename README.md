@@ -1,42 +1,94 @@
-# Broadcast Appliance Gobierno
+**English** · [Español](README.es.md)
 
-La ventana de prensa y ceremonial: sesiones, comisiones, audiencias y actos de gobierno.
+<h1 align="center">Broadcast Appliance Gobierno</h1>
 
-![Al abrir: elegís una plantilla o seguís con lo guardado.](capturas/inicio.png)
+<p align="center">
+  <strong>Agenda, seats, votes and report, in one place.</strong><br>
+  For councils, legislatures and committees that hold public sittings, with members in the chamber or remote.
+</p>
 
-*Al abrir: elegís una plantilla o seguís con lo guardado.*
+<p align="center">
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
+  <img alt="Windows and macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2ea44f"></a>
+</p>
 
-![Trabajando: lo que se ve y lo propio del oficio, en una pantalla.](capturas/trabajo.png)
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+</p>
 
-*Trabajando: lo que se ve y lo propio del oficio, en una pantalla.*
+A public sitting has rules, and all of them show: the quorum, who has the floor, which item is being discussed,
+how each member voted. Gobierno keeps the chamber, the agenda and the broadcast in the same window.
 
-![Los temas: se cambian con un toque.](capturas/temas.png)
+## What you can do
 
-*Los temas: se cambian con un toque.*
+- **See the chamber at a glance.** Every seat with its member, who is present and who is speaking, with the quorum
+  worked out for you.
+- **Work through the agenda.** The item being discussed appears in the on-screen titles and in the report.
+- **Keep the speakers' list.** Give the floor to the next person with one click.
+- **Vote and show the result.** Open the vote, close it, and the result is in view.
+- **Include members who are not in the room.** They join from their browser with a link.
+- **Finish with the documents ready.** The report in PDF, the recording on your computer and a page to publish
+  the files. You can stream the sitting to YouTube.
+- **Ask for what you need in plain words.** "Load the agenda for the sitting", "What majority does this item
+  need?". The built-in assistant answers and does it.
 
-Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
+## Start from a sitting, not from a blank screen
 
-- Sesión de un cuerpo deliberativo
-- Reunión de comisión
-- Audiencia pública
-- Acto institucional o colación
-
-Temas para elegir con un toque: Recinto, Bandera, Mármol y Nocturna.
-
-Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
-Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
-
-## Este repositorio
-
-No tiene el código del programa: dice cómo se arma esta versión. Lo genera `tools/derivados.py` del
-repositorio base a partir de `versiones/gobierno/`, así que **los cambios se hacen allá**: lo que se
-edite acá se pisa.
-
-| Archivo | Qué es |
+| Template | When to use it |
 |---|---|
-| `version.json` | el nombre, la ventana, qué módulos no trae y qué plantillas ofrece |
-| `BASE` | con qué versión de la base se compila; se actualiza sola cuando sale una nueva y pasa las pruebas |
-| `.github/workflows/compilar.yml` | compila y prueba para Windows y Linux; publicar es a mano |
+| **Regular sitting** | Seats, quorum and roll-call vote |
+| **Committee meeting** | Case files and committee reports |
+| **Public hearing** | Registered speakers, in turn |
+| **Government ceremony** | Anthem, speeches and press |
 
-Software libre, GPL-3.0, como la base.
+Six steps take you from the files to the report: prepare, agenda, check in, hold the sitting, vote, finish.
+
+Four themes change the whole look with one click: Chamber, Flag, Marble and Evening.
+
+<p align="center">
+  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+</p>
+
+Check your rules of procedure before relying on remote attendance and voting. The official record is always
+the one your secretariat certifies.
+
+## Try it
+
+> [!NOTE]
+> There is no installer to download yet. The first one will appear under **Releases** in this repository.
+> Until then, you can build it from source.
+
+You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and macOS 13.3 or later.
+With both repositories side by side:
+
+```bash
+git clone https://github.com/broadcast-appliance/gobierno.git
+git clone https://github.com/blairq/broadcast-appliance.git
+cd broadcast-appliance
+git checkout "$(cat ../gobierno/BASE)"
+make deps
+make app VERSION_ARCHIVO=../gobierno/version.json BUILD_DIR=build/gobierno
+```
+
+These commands are for a Mac. The
+[build guide](https://github.com/blairq/broadcast-appliance/blob/master/docs/en/building.md) lists the tools you
+need first and the steps for Windows.
+
+## Good to know
+
+- **The interface comes in English and Spanish.** You can write to the assistant in your own language.
+- **The assistant uses an account of yours:** Claude or Google Antigravity, or, under "Advanced", OpenCode or
+  an API key. Everything else works without it.
+- **This is a beta.** Rehearse with your own equipment and connection before anything important.
+
+## How it is made
+
+Gobierno is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+production studio. It runs on the same engine and shows only what this job needs. This repository holds the
+settings of the edition; the program's code, and the place to report problems or contribute, is the main
+repository. The files here are generated from it, so changes belong there.
+
+## License
+
+Free software under the [GPL-3.0](LICENSE).
