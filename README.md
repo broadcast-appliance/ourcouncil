@@ -67,12 +67,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/gobierno.git
+git clone https://github.com/broadcast-appliance/ourcouncil.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../gobierno/BASE)"
+git checkout "$(cat ../ourcouncil/BASE)"
 make deps
-make app VERSION_ARCHIVO=../gobierno/version.json BUILD_DIR=build/gobierno
+make app VERSION_ARCHIVO=../ourcouncil/version.json BUILD_DIR=build/ourcouncil
 ```
 
 These commands are for a Mac. The
