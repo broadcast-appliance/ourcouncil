@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Gobierno</h1>
+<h1 align="center">OurCouncil</h1>
 
 <p align="center">
   <strong>Agenda, seats, votes and report, in one place.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
 A public sitting has rules, and all of them show: the quorum, who has the floor, which item is being discussed,
-how each member voted. Gobierno keeps the chamber, the agenda and the broadcast in the same window.
+how each member voted. OurCouncil keeps the chamber, the agenda and the broadcast in the same window.
 
 ## What you can do
 
@@ -35,19 +35,24 @@ how each member voted. Gobierno keeps the chamber, the agenda and the broadcast 
 
 ## Start from a sitting, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
-| **Regular sitting** | Seats, quorum and roll-call vote |
 | **Committee meeting** | Case files and committee reports |
 | **Public hearing** | Registered speakers, in turn |
 | **Government ceremony** | Anthem, speeches and press |
+
+A fourth one, a regular sitting with seats, quorum and roll-call vote, comes ready only in Spanish for now.
 
 Six steps take you from the files to the report: prepare, agenda, check in, hold the sitting, vote, finish.
 
 Four themes change the whole look with one click: Chamber, Flag, Marble and Evening.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 Check your rules of procedure before relying on remote attendance and voting. The official record is always
@@ -63,12 +68,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/gobierno.git
+git clone https://github.com/broadcast-appliance/ourcouncil.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../gobierno/BASE)"
+git checkout "$(cat ../ourcouncil/BASE)"
 make deps
-make app VERSION_ARCHIVO=../gobierno/version.json BUILD_DIR=build/gobierno
+make app VERSION_ARCHIVO=../ourcouncil/version.json BUILD_DIR=build/ourcouncil
 ```
 
 These commands are for a Mac. The
@@ -84,7 +89,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Gobierno is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurCouncil is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.

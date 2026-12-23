@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Gobierno</h1>
+<h1 align="center">OurCouncil</h1>
 
 <p align="center">
   <strong>Orden del día, bancas, votos e informe, en una sola mesa.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
 Una sesión pública tiene reglas, y todas se ven: el quórum, quién tiene la palabra, qué punto se trata, cómo votó
-cada uno. Gobierno tiene el recinto, el orden del día y la transmisión en la misma ventana.
+cada uno. OurCouncil tiene el recinto, el orden del día y la transmisión en la misma ventana.
 
 ## Qué podés hacer
 
@@ -35,6 +35,10 @@ cada uno. Gobierno tiene el recinto, el orden del día y la transmisión en la m
 
 ## Arrancá con una sesión armada, no con una pantalla vacía
 
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+</p>
+
 | Plantilla | Para cuándo |
 |---|---|
 | **Sesión ordinaria** | Bancas, quórum y votación nominal |
@@ -48,7 +52,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Recinto, Bandera, Mármol y Nocturna.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 Antes de confiar en la asistencia y el voto a distancia, revisá tu reglamento. El registro oficial es siempre el
@@ -64,12 +68,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/gobierno.git
+git clone https://github.com/broadcast-appliance/ourcouncil.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../gobierno/BASE)"
+git checkout "$(cat ../ourcouncil/BASE)"
 make deps
-make app VERSION_ARCHIVO=../gobierno/version.json BUILD_DIR=build/gobierno
+make app VERSION_ARCHIVO=../ourcouncil/version.json BUILD_DIR=build/ourcouncil
 ```
 
 Estos comandos son para Mac. La
@@ -85,7 +89,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Gobierno es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurCouncil es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.
