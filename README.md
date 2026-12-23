@@ -3,12 +3,17 @@
 La ventana de prensa y ceremonial: sesiones, comisiones, audiencias y actos de gobierno.
 
 Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana ordenada por pasos y solo lo que hace falta. Trae las plantillas de:
+con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
 
 - Sesión de un cuerpo deliberativo
 - Reunión de comisión
 - Audiencia pública
 - Acto institucional o colación
+
+Temas para elegir con un toque: Recinto, Bandera, Mármol y Nocturna.
+
+Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
+Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
 
 ## Este repositorio
 
