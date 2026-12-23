@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 A public sitting has rules, and all of them show: the quorum, who has the floor, which item is being discussed,
@@ -33,11 +33,11 @@ how each member voted. OurCouncil keeps the chamber, the agenda and the broadcas
 - **Ask for what you need in plain words.** "Load the agenda for the sitting", "What majority does this item
   need?". The built-in assistant answers and does it.
 
-## Start from a sitting, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from a sitting, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -51,7 +51,7 @@ Six steps take you from the files to the report: prepare, agenda, check in, hold
 Four themes change the whole look with one click: Chamber, Flag, Marble and Evening.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 Check your rules of procedure before relying on remote attendance and voting. The official record is always

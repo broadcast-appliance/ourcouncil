@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 Una sesión pública tiene reglas, y todas se ven: el quórum, quién tiene la palabra, qué punto se trata, cómo votó
@@ -33,11 +33,11 @@ cada uno. OurCouncil tiene el recinto, el orden del día y la transmisión en la
 - **Pedir lo que necesitás con tus palabras.** «Cargá el orden del día de la sesión», «¿Qué mayoría necesita este
   punto?». El asistente incluido contesta y lo hace.
 
-## Arrancá con una sesión armada, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con una sesión armada, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -52,7 +52,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Recinto, Bandera, Mármol y Nocturna.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 Antes de confiar en la asistencia y el voto a distancia, revisá tu reglamento. El registro oficial es siempre el
