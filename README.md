@@ -41,11 +41,10 @@ how each member voted. OurCouncil keeps the chamber, the agenda and the broadcas
 
 | Template | When to use it |
 |---|---|
+| **Regular sitting** | Seats, quorum and roll-call vote |
 | **Committee meeting** | Case files and committee reports |
 | **Public hearing** | Registered speakers, in turn |
 | **Government ceremony** | Anthem, speeches and press |
-
-A fourth one, a regular sitting with seats, quorum and roll-call vote, comes ready only in Spanish for now.
 
 Six steps take you from the files to the report: prepare, agenda, check in, hold the sitting, vote, finish.
 
@@ -68,12 +67,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/ourcouncil.git
+git clone https://github.com/broadcast-appliance/gobierno.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../ourcouncil/BASE)"
+git checkout "$(cat ../gobierno/BASE)"
 make deps
-make app VERSION_ARCHIVO=../ourcouncil/version.json BUILD_DIR=build/ourcouncil
+make app VERSION_ARCHIVO=../gobierno/version.json BUILD_DIR=build/gobierno
 ```
 
 These commands are for a Mac. The
