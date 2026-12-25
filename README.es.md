@@ -49,6 +49,10 @@ cada uno. OurCouncil tiene el recinto, el orden del día y la transmisión en la
   <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
 
+<p align="center">
+  <img alt="La página que abre el público en su teléfono o su computadora" src="docs/screenshots/es/page.jpg" width="600">
+</p>
+
 ## Arrancá con una sesión armada, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
